@@ -1,0 +1,7 @@
+.env
+sessions/
+logs/
+__pycache__/
+*.pyc
+downloaded_files/
+scratch/
